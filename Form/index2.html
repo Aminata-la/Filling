@@ -2,58 +2,61 @@
 
   <header>
     <h1>Liste des étudiants</h1>
-    <div style="text-align: right; margin-bottom: 10px;">
-      <button type="button" onclick="window.location.href='index.html'">Ajouter</button>
-    </div>
   </header>
 
   <main>
-    <table border="1" cellpadding="8" cellspacing="0">
-      <thead>
-        <tr>
-          <th>Id</th>
-          <th>Nom</th>
-          <th>Prénom</th>
-          <th>Date de naissance</th>
-          <th>Âge</th>
-          <th>Filière</th>
-          <th>Action</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>KONE</td>
-          <td>Ali</td>
-          <td>20-10-2002</td>
-          <td>24</td>
-          <td>AP</td>
-          <td>
-            <div style="display: inline-flex; gap: 6px; white-space: nowrap;">
-              <button type="button" onclick="window.location.href='detail.php?id=1'">Détail</button>
-              <button type="button" onclick="window.location.href='modifier.php?id=1'">Modifier</button>
-              <button type="button" onclick="window.location.href='supprimer.php?id=1'">Supprimer</button>
-            </div>
-          </td>
-        </tr>
+    <div style="display: inline-block;">
+      <div style="text-align: right; margin-bottom: 10px;">
+        <button type="button" onclick="window.location.href='index.html'">Ajouter</button>
+      </div>
 
-        <tr>
-          <td>2</td>
-          <td>DIALLO</td>
-          <td>Aïcha</td>
-          <td>20-03-2000</td>
-          <td>26</td>
-          <td>IG</td>
-          <td>
-            <div style="display: inline-flex; gap: 6px; white-space: nowrap;">
-              <button type="button" onclick="window.location.href='detail.php?id=2'">Détail</button>
-              <button type="button" onclick="window.location.href='modifier.php?id=2'">Modifier</button>
-              <button type="button" onclick="window.location.href='supprimer.php?id=2'">Supprimer</button>
-            </div>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Id</th>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Date de naissance</th>
+            <th>Âge</th>
+            <th>Filière</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>KONE</td>
+            <td>Ali</td>
+            <td>20-10-2002</td>
+            <td>24</td>
+            <td>AP</td>
+            <td>
+              <div style="display: inline-flex; gap: 6px; white-space: nowrap;">
+                <button type="button" onclick="window.location.href='detail.php?id=1'">Détail</button>
+                <button type="button" onclick="window.location.href='modifier.php?id=1'">Modifier</button>
+                <button type="button" onclick="window.location.href='supprimer.php?id=1'">Supprimer</button>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>DIALLO</td>
+            <td>Aïcha</td>
+            <td>20-03-2000</td>
+            <td>26</td>
+            <td>IG</td>
+            <td>
+              <div style="display: inline-flex; gap: 6px; white-space: nowrap;">
+                <button type="button" onclick="window.location.href='detail.php?id=2'">Détail</button>
+                <button type="button" onclick="window.location.href='modifier.php?id=2'">Modifier</button>
+                <button type="button" onclick="window.location.href='supprimer.php?id=2'">Supprimer</button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </main>
 
 </body>
